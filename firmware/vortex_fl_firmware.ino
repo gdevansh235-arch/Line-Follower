@@ -4,8 +4,7 @@
 // VORTEX FLF Rev 2 - Robust starting firmware
 // ESP32 + 8-channel QTR-RC-style sensor + TB6612FNG
 // Arduino-ESP32 Core 3.x
-//
-// Verify all GPIOs and the actual sensor board before use.
+
 // Sensor array ordered LEFT -> RIGHT.
 
 const int SENSORS = 8;
