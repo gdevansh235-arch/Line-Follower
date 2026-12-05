@@ -1,0 +1,20 @@
+Part,Description,Qty,Unit Price (USD),Total Price (USD),Vendor,Product URL
+Main chassis plate,Chassis,1,4.21,4.21,IndiaMart,https://www.indiamart.com/search.mp?ss=precision%20laser%20cut%20aluminium%205052%202mm
+Motor mounting brackets,Motor holding plate,1,2.63,2.63,IndiaMart,https://www.indiamart.com/search.mp?ss=custom%20precision%20sheet%20metal%20bracket
+N20 gearmotor,Motor,1,3.5,3.5,roboticsdna,https://roboticsdna.in/product/n20-6v-300-rpm-micro-gear-dc-motor/
+Drive wheels,Wheels,2,3.69,7.38,Robu,https://robu.in/product-category/robot-wheels/
+Line sensor array,Sensor,1,16.85,16.85,pololu,https://www.pololu.com/product/4148
+ESP-32,Controller board,1,6.32,6.32,espressif,https://www.espressif.com/en/products/devkits
+Dual motor driver,Motor driver,1,3.69,3.69,Pololu,https://www.pololu.com/product/713
+Motor power regulator,Motor power regulator,1,3.69,3.69,Robu,https://robu.in/product-category/electronic-modules/electronic-module/buck-boost-converter/buck-converter/
+Logic power regulator,Logic power regulator,1,12.63,12.63,robu,https://robu.in/product-category/electronic-modules/electronic-module/buck-boost-converter/buck-converter/
+2S LiPo pouch battery,Battery,1,17.15,17.15,robu,https://robu.in/product/orange-2200mah-2s-45c-lithium-polymer-battery-pack-lipo/?gad_source=1&gad_campaignid=17416544847&gbraid=0AAAAADvLFWcG8CO9T0tDYfiDrYYbtb124&gclid=CjwKCAjwuczWBhA9EiwAYGgEoTIAVoGPOpGpScDIDreqmTt9AWdBAhE_6sG2QkblqGZRfZVl4n77SRoC6FEQAvD_BwE
+Rear support caster/skid,Rear support caster/skid,1,1.9,1.9,robu,https://robu.in/product-category/caster-wheels/
+PETG sensor holder,Sensor holder,1,1.9,1.9,IndiaMart,https://www.indiamart.com/search.mp?ss=3d%20printing%20service
+PETG battery cradle,Battery cradle,1,1.9,1.9,IndiaMart,https://www.indiamart.com/search.mp?ss=3d%20printing%20service
+Fasteners and spacers,Fasteners and spacers,1,2.63,2.63,Robu,https://robu.in/product-category/mechanical-hardware/
+"Switch, wiring and connectors","Switch, wiring and connectors",1,2.63,2.63,Robu,https://robu.in/product-category/connectors/
+Battery charger,Charging battery,1,5.25,5.25,qbmindia,https://qbmindia.com/shop/batteries/lipo-battery-charger-battery-balancer-charger-7-4-11-1v-rc-pro-compact-charger-b3ac/
+Tax & shipping,,,,5,,
+,,,,,,
+Total price,,,,99.26,,
